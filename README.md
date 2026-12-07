@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-EDU&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-EDU banner" />
 # MuseAi-EDU
 ![MUSE AI EDU hero banner](assets/hero.svg)
 > FED's MUSE AI EDU — a dependency-free, dark-mode learning hub turning Muse's operating vocabulary into a field guide.
