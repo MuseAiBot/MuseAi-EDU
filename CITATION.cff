@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-EDU, please cite it as below."
+type: software
+title: MuseAi-EDU
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "FED's MUSE AI EDU — a dependency-free, dark-mode learning hub turning Muse's operating vocabulary into a field guide."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-EDU"
+url: "https://museaibot.github.io/MuseAi-EDU/"
+license: MIT
+keywords:
+  - css
+  - education
+  - guide
+  - html
+  - javascript
+  - learning
+  - muse-ai
+  - museai
