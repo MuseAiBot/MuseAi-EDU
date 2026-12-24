@@ -1,6 +1,6 @@
 <div align="center">
 # MuseAi-EDU
-![MUSE AI EDU hero banner](assets/hero.svg)
+
 > FED's MUSE AI EDU — a dependency-free, dark-mode learning hub turning Muse's operating vocabulary into a field guide.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
